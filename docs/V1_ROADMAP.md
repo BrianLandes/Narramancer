@@ -32,7 +32,7 @@
 | Odin Inspector coexistence check | ❌ Not run — needs a copy of Odin Inspector |
 | #2 Core extraction | ❌ Not started — gated on the post-launch measurement |
 | #4 Multi-window xNode | ❌ Not started — sized, see §4 B6 |
-| Repo license | ✅ Resolved 2026-08-11 — PolyForm Noncommercial 1.0.0 going forward. See [`../LICENSING.md`](../LICENSING.md) |
+| Repo license | ✅ MIT since 2026-12-15 (PolyForm Noncommercial from 2026-08-11 until then). See [`../LICENSING.md`](../LICENSING.md) |
 | Listing | Still 0.5.7, still the old positioning. Nothing in §3 has started, and the §1 baseline is not recorded yet |
 
 **Scale of the thing:** ~27k LOC of first-party script (excluding vendored xNode), 156 node types, 78 editor

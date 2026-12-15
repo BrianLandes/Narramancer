@@ -17,6 +17,15 @@ Archive of completed tasks and finished phases, moved here from
 
 ---
 
+## Completed 2026-12-15
+
+- [x] **Relicensed to MIT** (from PolyForm Noncommercial 1.0.0). Narramancer is the AI and dialog base of Pseudo
+  World, which is being published as an open-source framework, so people building commercial games on it must be
+  able to ship Narramancer too. `LICENSE` is now the MIT text plus notes (third-party components keep their
+  licenses; pre-8bebd0c versions stay Apache-2.0 too; PolyForm-era versions are now also offered under MIT; the
+  Asset Store purchase is optional). `LICENSING.md`, the README's Licensing section and the V1 roadmap row match.
+  The launch copy still says "source-available": a task in `tasks.md` reworks it.
+
 ## Completed 2026-10-28
 
 The pre-launch pass on branch `prelaunch`: the build-reported fixes, the Tier B authoring riders, and the

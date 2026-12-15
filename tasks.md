@@ -425,11 +425,9 @@ Everything here goes out together, on a build that already has the new serialize
   `save anywhere`, `visual novel`, `dialogue`. Also confirm which category is primary.
 - [~] **Rewrite README as a landing page** — *done 2026-10-29 except the YouTube link (`YOUTUBE_ID`); hold the push until approval day.* — demo GIF at top, one paragraph, link to the listing. Currently
   it's feature documentation. Repos rank in Google for queries the Asset Store page never will. Add a short
-  licensing line pointing at [`LICENSING.md`](LICENSING.md) — "free for noncommercial use; commercial use needs
-  an Asset Store license" is a feature, stated plainly.
-  - ⚠️ **Say "source-available," never "open source"** — here, on the listing, on narramancer.com, and in any
-    forum post. PolyForm Noncommercial is not OSI-approved, and the distinction gets policed hard in developer
-    communities. Getting it wrong turns a selling point into an argument.
+  licensing line pointing at [`LICENSING.md`](LICENSING.md). Since 2026-12-15 Narramancer is MIT: say "open
+  source (MIT)", and the README's Licensing section already does.
+- [ ] **Rework the launch copy for MIT** — Narramancer became MIT on 2026-12-15 (so it can be the AI base of the open-source Pseudo World framework). The copy still says "source-available, commercial use needs a purchase, never say open source": [`docs/LAUNCH_COPY.md`](docs/LAUNCH_COPY.md), [`docs/NARRAMANCER_COM_HANDOFF.md`](docs/NARRAMANCER_COM_HANDOFF.md), [`docs/PROFESSIONAL_BAD_GUYS_SITE_HANDOFF.md`](docs/PROFESSIONAL_BAD_GUYS_SITE_HANDOFF.md), the store listing and narramancer.com. The Asset Store purchase is now the packaged release and support, not a license; revisit the $39 price with that in mind.
 - [ ] **narramancer.com: move the Naninovel recommendation** — *handoff: [`docs/NARRAMANCER_COM_HANDOFF.md`](docs/NARRAMANCER_COM_HANDOFF.md).* — it currently talks visual-novel devs out of the
   product inside the pitch paragraph, at the moment of decision. Keep the honesty; relocate to a comparison
   page further down the funnel.

@@ -88,11 +88,10 @@ Chapter 7 of the Getting Started guide has the steps.
 
 ## Licensing
 
-Narramancer is **source-available**: free to read, fork, modify and use for noncommercial projects under the
-[PolyForm Noncommercial 1.0.0](LICENSE) license. Using it in anything you sell or monetize, or at work, needs a
-license from the [Asset Store](https://assetstore.unity.com/packages/tools/visual-scripting/narramancer-269301).
-[`LICENSING.md`](LICENSING.md) explains it in plain language, including the Apache-2.0 terms that still cover
-versions released before the change.
+Narramancer is **open source under the [MIT License](LICENSE)**: use it, modify it and ship it in anything,
+commercial or not. The [Asset Store](https://assetstore.unity.com/packages/tools/visual-scripting/narramancer-269301)
+listing is the packaged release and a way to support development. [`LICENSING.md`](LICENSING.md) explains it in
+plain language, with the license history.
 
 Bundled third-party code keeps its own license: [xNode](https://github.com/Siccity/xNode) and
 Unity-SerializableDictionary (MIT), and Open Sans (SIL OFL). See
