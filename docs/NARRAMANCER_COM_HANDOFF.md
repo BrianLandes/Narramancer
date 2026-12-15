@@ -94,7 +94,7 @@ is built into the PDF that ships in the package. The site must not contradict it
 
 Mention **Unity 6** wherever setup is described.
 
-### 5. A footer licence line
+### 5. A footer license line
 
 Add: *Narramancer is source-available. It's free for noncommercial use under PolyForm Noncommercial 1.0.0, and
 commercial use needs an Asset Store license.* Link it to [`LICENSING.md`][licensing] and the GitHub repo.
